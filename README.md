@@ -120,58 +120,32 @@ My goal is simple: build AI that automates real work, and can explain every outp
 
 ---
 
-<h2 align="center">🔥 Words I Work By</h2>
+<h2 align="center">Words I Work By</h2>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+> “Fake has become so normal that people get offended by honesty.”
+
+> “A foolish man prays for an easier road. A wise man prays for stronger legs.”
+
+<details>
+<summary>More quotes</summary>
 
 > *"The price of anything is the amount of life you exchange for it."*
 >
 > — Henry David Thoreau
 
-</td>
-<td width="50%" valign="top">
-
-> *"Genius is one percent inspiration and ninety-nine percent perspiration."*
->
-> — Thomas Edison
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
 > *"We must all suffer from one of two pains: the pain of discipline or the pain of regret."*
 >
 > — Jim Rohn
-
-</td>
-<td valign="top">
 
 > *"There are no secrets to success. It is the result of preparation, hard work, and learning from failure."*
 >
 > — Colin Powell
 
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> *"The only place where success comes before work is in the dictionary."*
->
-> — Vidal Sassoon
-
-</td>
-<td valign="top">
-
 > *"Success is the sum of small efforts, repeated day in and day out."*
 >
 > — Robert Collier
 
-</td>
-</tr>
-</table>
+</details>
 
 <p align="center">
   <img src="assets/footer.svg" alt="Thanks for stopping by" width="100%">
