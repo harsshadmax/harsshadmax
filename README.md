@@ -48,48 +48,24 @@ My goal is simple: build AI that automates real work, and can explain every outp
 
 <h2 align="center">💻 Tech Stack</h2>
 
-<p align="center"><sub><b>LANGUAGES</b></sub></p>
+<p align="center"><sub><b>LANGUAGES &amp; SHELL</b></sub></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,java,c,dart,bash,html,css&theme=dark" alt="languages">
+  <img src="https://skillicons.dev/icons?i=python,ts,c,bash&theme=dark" alt="Python, TypeScript, C, Bash">
 </p>
 
-<p align="center"><sub><b>BACKEND AND DATA</b></sub></p>
+<p align="center"><sub><b>BACKEND &amp; DATA</b></sub></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,mongodb,supabase,firebase&theme=dark" alt="backend and data">
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,mongodb,supabase,firebase&theme=dark" alt="FastAPI, Node.js, MongoDB, Supabase, Firebase">
 </p>
 
 <p align="center"><sub><b>FRONTEND</b></sub></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,flutter&theme=dark" alt="frontend">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,flutter&theme=dark" alt="Next.js, React, Flutter">
 </p>
 
-<p align="center"><sub><b>TOOLS, TESTING AND DEPLOYMENT</b></sub></p>
+<p align="center"><sub><b>TOOLS</b></sub></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,jest,vitest&theme=dark" alt="tools">
-</p>
-
-<p align="center"><sub><b>AI, RAG AND AUTOMATION</b></sub></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch">
-  <img src="https://img.shields.io/badge/Ollama-21262d?style=for-the-badge" alt="Ollama">
-  <img src="https://img.shields.io/badge/Qdrant-21262d?style=for-the-badge" alt="Qdrant">
-  <img src="https://img.shields.io/badge/n8n-21262d?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
-  <img src="https://img.shields.io/badge/Hugging_Face-21262d?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face">
-</p>
-
-<p align="center"><sub><b>SECURITY (LEARNING AND LABS)</b></sub></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Kali_Linux-21262d?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux">
-  <img src="https://img.shields.io/badge/Burp_Suite-21262d?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite">
-  <img src="https://img.shields.io/badge/Wireshark-21262d?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
-  <img src="https://img.shields.io/badge/Nmap-21262d?style=for-the-badge" alt="Nmap">
-  <img src="https://img.shields.io/badge/CyberChef-21262d?style=for-the-badge" alt="CyberChef">
-</p>
-
-<p align="center"><sub><b>HOSTING</b></sub></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Vercel-21262d?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
-  <img src="https://img.shields.io/badge/Render-21262d?style=for-the-badge&logo=render&logoColor=white" alt="Render">
+  <img src="https://skillicons.dev/icons?i=docker,git,linux&theme=dark" alt="Docker, Git, Linux">
 </p>
 
 ---
