@@ -2,11 +2,11 @@
   <img src="assets/hands.png" alt="Dithered hands reaching toward a terminal window" width="620">
 </p>
 
-<h1 align="center">Hi 👋, I'm Harsshad</h1>
+<h1 align="center">Harsshad PA</h1>
 
-<h3 align="center">AI Automation Engineer · Backend Engineer · Cybersecurity Enthusiast</h3>
+<p align="center"><strong>AI Automation Engineer · Backend Engineer · Cybersecurity Enthusiast</strong></p>
 
-<h3 align="center"><code>Automate. Verify. Repeat.</code></h3>
+<h2 align="center"><strong>Automate. Verify. Repeat.</strong></h2>
 
 <p align="center">Building AI systems and backend services that do the boring work, and show their work so you can trust the result.</p>
 
@@ -127,9 +127,9 @@ My goal is simple: build AI that automates real work, and can explain every outp
 
 <h2 align="center">Words I Work By</h2>
 
-> “Fake has become so normal that people get offended by honesty.”
+> ### **“Fake has become so normal that people get offended by honesty.”**
 
-> “A foolish man prays for an easier road. A wise man prays for stronger legs.”
+> ### **“A foolish man prays for an easier road. A wise man prays for stronger legs.”**
 
 <details>
 <summary>More quotes</summary>
