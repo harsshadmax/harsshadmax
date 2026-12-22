@@ -127,9 +127,13 @@ My goal is simple: build AI that automates real work, and can explain every outp
 
 <h2 align="center">Words I Work By</h2>
 
-> ### **“Fake has become so normal that people get offended by honesty.”**
+<h3 align="center">
+  <strong>“Fake has become so normal<br>that people get offended by honesty.”</strong>
+</h3>
 
-> ### **“A foolish man prays for an easier road. A wise man prays for stronger legs.”**
+<h3 align="center">
+  <strong>“A foolish man prays for an easier road.<br>A wise man prays for stronger legs.”</strong>
+</h3>
 
 <details>
 <summary>More quotes</summary>
