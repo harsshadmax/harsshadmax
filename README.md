@@ -105,6 +105,11 @@ My goal is simple: build AI that automates real work, and can explain every outp
   <img src="https://streak-stats.demolab.com?user=harsshadmax&background=0d1117&border=30363d&stroke=30363d&ring=e6edf3&fire=ffffff&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=e6edf3&sideLabels=8b949e&dates=8b949e" alt="streak">
 </p>
 
+<p align="center"><sub><b>GITHUB TROPHIES</b></sub></p>
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=harsshadmax&amp;theme=onedark&amp;no-frame=true&amp;no-bg=true&amp;margin-w=4&amp;column=7&amp;rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" alt="GitHub trophies for harsshadmax" />
+</p>
+
 ---
 
 <h2 align="center">📈 Activity Graph</h2>
